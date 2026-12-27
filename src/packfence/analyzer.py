@@ -70,9 +70,11 @@ def build_qkv(
     L = int(sum(segments))
     g = torch.Generator(device="cpu")
     g.manual_seed(_stable_ints(tuple(segments)))
-    q = torch.randn(1, heads, L, head_dim, generator=g, dtype=torch.float32)
-    k = torch.randn(1, heads, L, head_dim, generator=g, dtype=torch.float32)
-    v = torch.randn(1, heads, L, head_dim, generator=g, dtype=torch.float32)
+    # float64 keeps synthetic attention numerically stable and byte-reproducible
+    # across CPU microarchitectures/BLAS kernels (float32 SDPA differed at ~1e-6).
+    q = torch.randn(1, heads, L, head_dim, generator=g, dtype=torch.float64)
+    k = torch.randn(1, heads, L, head_dim, generator=g, dtype=torch.float64)
+    v = torch.randn(1, heads, L, head_dim, generator=g, dtype=torch.float64)
     return q, k, v
 
 
@@ -99,8 +101,10 @@ def _block_mask_torch(segments: tuple[int, ...], attention_type: str, window: in
 
 
 def _additive_from_bool(allowed: torch.Tensor) -> torch.Tensor:
-    min_dtype = torch.finfo(torch.float32).min
-    m = torch.where(allowed, torch.tensor(0.0, dtype=torch.float32), torch.tensor(min_dtype, dtype=torch.float32))
+    # float64 matches the synthetic Q/K/V dtype so additive masks are never mixed
+    # with float32 SDPA internals (which broke large finite-min masks).
+    min_dtype = torch.finfo(torch.float64).min
+    m = torch.where(allowed, torch.tensor(0.0, dtype=torch.float64), torch.tensor(min_dtype, dtype=torch.float64))
     return m[None, None, :, :]
 
 
@@ -382,6 +386,8 @@ def _sdpa_forward(
     sdpa_mask: torch.Tensor | None,
     is_causal: bool,
 ) -> torch.Tensor:
+    if sdpa_mask is not None and sdpa_mask.is_floating_point() and sdpa_mask.dtype != q.dtype:
+        sdpa_mask = sdpa_mask.to(q.dtype)
     return F.scaled_dot_product_attention(
         q,
         k,
@@ -461,7 +467,7 @@ def _analyze_resolved(resolved: ResolvedInputs, spec_for_report: LayoutSpec) -> 
     segments = tuple(resolved.segments)
     L = int(sum(segments))
     config = _config_for(resolved)
-    embeds = torch.zeros((1, L, HEAD_DIM), dtype=torch.float32)
+    embeds = torch.zeros((1, L, HEAD_DIM), dtype=torch.float64)
     cache_position = torch.arange(L, dtype=torch.long)
 
     try:
@@ -558,7 +564,7 @@ def _analyze_resolved(resolved: ResolvedInputs, spec_for_report: LayoutSpec) -> 
         w_masked = torch.where(forbidden, w_heads, torch.full_like(w_heads, -1.0))
         flat = int(torch.argmax(w_masked).item())
         q_star, k_star = divmod(flat, L)
-        delta = torch.tensor([1.0 if d % 2 == 0 else -1.0 for d in range(HEAD_DIM)], dtype=torch.float32)
+        delta = torch.tensor([1.0 if d % 2 == 0 else -1.0 for d in range(HEAD_DIM)], dtype=v.dtype)
         v_pert = v.clone()
         v_pert[:, :, k_star, :] += delta[None, None, :]
         try:

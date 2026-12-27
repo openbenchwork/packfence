@@ -107,7 +107,9 @@ All reports are generated from real runs by `experiments/run_all.py`; nothing in
 ## Determinism and environment
 
 Pinned Python 3.12, `torch==2.7.1+cpu` (PyTorch CPU index), `transformers==4.57.1`,
-`numpy==2.2.6`. Q/K/V are deterministic; reports contain no timestamps or local paths.
+`numpy==2.2.6`. Q/K/V and additive masks use float64 synthetic tensors so SDPA
+results are byte-reproducible across CPU microarchitectures/BLAS kernels; reports
+contain no timestamps or local paths.
 Two consecutive full runs of `experiments/run_all.py` produce byte-identical reports
 and `reports/gate.json`; CI checks this with `git diff --exit-code -- reports/`.
 

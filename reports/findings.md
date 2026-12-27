@@ -16,7 +16,7 @@ This file is regenerated from the real JSON evidence in `reports/`. All activati
 | Criterion | Observed | Threshold | Passed |
 |---|---|---|---|
 | S1 | completed=216, errors=0, combinations=216 | completed=216, errors=0 | True |
-| S2 | reproduced=2, cross_example_activation_changes={'added_all_ones_attention_mask': 1.889161, 'omitted_position_resets': 1.889161}, mechanism_ids=['added_all_ones_attention_mask', 'omitted_position_resets'], torch=2.7.1+cpu, transformers=4.57.1, cuda_available=False, reference_control_isolated=True | reproduced=2, min_cross_example_activation_change=0.0001, transformers=4.57.1, torch=2.7.1+cpu | True |
+| S2 | reproduced=2, cross_example_activation_changes={'added_all_ones_attention_mask': 2.523309, 'omitted_position_resets': 2.523309}, mechanism_ids=['added_all_ones_attention_mask', 'omitted_position_resets'], torch=2.7.1+cpu, transformers=4.57.1, cuda_available=False, reference_control_isolated=True | reproduced=2, min_cross_example_activation_change=0.0001, transformers=4.57.1, torch=2.7.1+cpu | True |
 | S3 | valid=120, violating=96, false_safe=0, false_alarms=0, mask_mismatch_layouts=0, detector_errors=0 | valid=120, violating=96, false_safe=0, false_alarms_max=1 | True |
 | S4 | violating_layouts=96, verified=96, permitted_edge_losses=0, forbidden_influence_max=0.0, required_attention_preserved=96 | violating_layouts=96, verified_min=90, permitted_edge_losses=0 | True |
 | S5 | configs=30, unknown=30, incorrectly_certified=0 | configs=30, unknown=30, incorrectly_certified=0 | True |
@@ -25,7 +25,7 @@ This file is regenerated from the real JSON evidence in `reports/`. All activati
 |---|---|---|
 | K1 | False | false_safe=0, oracle_detector_errors=0 |
 | K2 | False | permitted_edge_losses=0, layouts_with_permitted_loss=0 |
-| K3 | False | reproduced=2, cross_example_activation_changes=[1.889161, 1.889161], threshold=0.0001 |
+| K3 | False | reproduced=2, cross_example_activation_changes=[2.523309, 2.523309], threshold=0.0001 |
 | K4 | False | incorrectly_certified=0, unknown=30, configs=30 |
 
 ## S1 — 216-combination matrix
@@ -39,8 +39,8 @@ This file is regenerated from the real JSON evidence in `reports/`. All activati
 ## S2 — boundary-loss mechanisms reproduced
 
 - Reference packed layout segments=[6, 8, 5], resetting position_ids, attention_mask=None: verdict `SAFE`, forbidden edges 0, mask kind `transformers_bool_4d`.
-- `added_all_ones_attention_mask`: verdict `LEAK`, mask kind `transformers_returned_none_is_causal`, 118 forbidden edges, cross-example activation change vs reference **1.889161** (>= 0.0001), reproduced=True.
-- `omitted_position_resets`: verdict `LEAK`, mask kind `transformers_bool_4d`, 118 forbidden edges, cross-example activation change vs reference **1.889161** (>= 0.0001), reproduced=True.
+- `added_all_ones_attention_mask`: verdict `LEAK`, mask kind `transformers_returned_none_is_causal`, 118 forbidden edges, cross-example activation change vs reference **2.523309** (>= 0.0001), reproduced=True.
+- `omitted_position_resets`: verdict `LEAK`, mask kind `transformers_bool_4d`, 118 forbidden edges, cross-example activation change vs reference **2.523309** (>= 0.0001), reproduced=True.
 - `reproduced`: **2** / 2.
 
 ## S3 — independent oracle agreement

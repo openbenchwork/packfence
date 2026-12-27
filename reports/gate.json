@@ -40,8 +40,8 @@
       "observed": {
         "reproduced": 2,
         "cross_example_activation_changes": {
-          "added_all_ones_attention_mask": 1.889161,
-          "omitted_position_resets": 1.889161
+          "added_all_ones_attention_mask": 2.523309,
+          "omitted_position_resets": 2.523309
         },
         "mechanism_ids": [
           "added_all_ones_attention_mask",
@@ -131,8 +131,8 @@
       "observed": {
         "reproduced": 2,
         "cross_example_activation_changes": [
-          1.889161,
-          1.889161
+          2.523309,
+          2.523309
         ],
         "threshold": 0.0001
       },
@@ -153,9 +153,9 @@
   "kill_triggered": false,
   "gate_passed": true,
   "evidence_sha256": {
-    "matrix.json": "de0c970460c07ea4a1adb4b09d60d954c50903f2beb2feef521d363fdbe04469",
-    "mechanisms.json": "80ec958cc2bf585206af080402bdc55d7caa4d8897c6a7cefc3fb23a4db5b262",
-    "oracle.json": "2ef75e169bc3f6b0fa3e539c45edd84e778dc7cd57dcd088680cf42ba518afd6",
+    "matrix.json": "4d9c71ad8dab24df8e0844662d552c40735827afab567a29e9cbe97985f45618",
+    "mechanisms.json": "9ebf606eeececf1490d9d6d7f58a0d4c2f743281e1d5021798e2995f30ff6da9",
+    "oracle.json": "2d3b9d8b1d7ef21b41cd8831d8a8997500296beeac10d10285156e079576d600",
     "repair.json": "6021fd1d99c5900fba001c6f2d93f6b25938bc7da691ef1e2a5756fd8b2fcfb5",
     "unsupported.json": "208a6f0df9cdb82590428c354fc59ee0c5db55fba76d5d1c4f044ca850291583"
   }

@@ -21,7 +21,7 @@ Initial public release.
   fixtures, `assert_isolated`/`assert_leaks` helpers).
 - Pre-registered gate and checked-in real-run evidence: 216/216 matrix combinations
   (162 LEAK / 54 SAFE), both boundary-loss mechanisms reproduced (118 forbidden edges,
-  1.889161 activation change), oracle parity on 120 valid + 96 violating layouts (0
+  2.523309 activation change), oracle parity on 120 valid + 96 violating layouts (0
   false safe/false alarms), 96/96 verified repairs with `permitted_edge_losses=0`,
   30/30 unsupported configurations `UNKNOWN`.
 - 40 tests (18 offline + 22 live), CI offline + live jobs with report determinism

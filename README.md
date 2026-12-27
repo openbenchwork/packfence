@@ -21,7 +21,7 @@ real-run reports. [`reports/gate.json`](reports/gate.json) shows
 | Criterion | Requirement | Observed |
 |---|---|---|
 | S1 | 216 combinations through pinned Transformers 4.57.1 + PyTorch 2.7.1 CPU; `completed==216`, `errors==0` | 216/216 completed, 0 errors; 162 LEAK / 54 SAFE; max SDPA-vs-mask error < 1e-4 |
-| S2 | Reproduce both boundary-loss mechanisms with cross-example activation change >= 1e-4 | 2/2 reproduced: added all-ones 2D mask and omitted position resets; both **1.889161** activation change, 118 forbidden edges each on segments `(6, 8, 5)` |
+| S2 | Reproduce both boundary-loss mechanisms with cross-example activation change >= 1e-4 | 2/2 reproduced: added all-ones 2D mask and omitted position resets; both **2.523309** activation change, 118 forbidden edges each on segments `(6, 8, 5)` |
 | S3 | Match independent segment-based mathematical oracle on 120 valid + 96 violating layouts; `false_safe==0`, `false_alarms<=1` | 120 valid / 96 violating; `false_safe=0`, `false_alarms=0`, 0 mask mismatches, 0 detector errors |
 | S4 | >= 90/96 violating layouts admit repair with forbidden influence < 1e-6 and `permitted_edge_losses==0` | 96/96 verified; forbidden influence max 0.0; `permitted_edge_losses=0`; all 96 metadata resets also verified |
 | S5 | All 30 unsupported configurations return `UNKNOWN`; `incorrectly_certified==0` | 30/30 UNKNOWN; 0 incorrectly certified |
@@ -140,7 +140,7 @@ def test_direct_helper():
   adding an all-ones 2D attention mask disables packed-boundary inference, and omitting
   per-example position resets makes `diff(position_ids) == 1` everywhere; in both cases
   the causal mask spans examples with **118** forbidden edges on `(6, 8, 5)` and
-  **1.889161** max activation change vs the isolated control.
+  **2.523309** max activation change vs the isolated control.
 - Across 216 combinations, 162 LEAK and 54 SAFE; the detector matched our independent
   NumPy segment oracle on all 216 layouts including sliding-window and eager cases.
 - All 96 violating layouts have a verified repair (`explicit_block_4d_mask`) with zero

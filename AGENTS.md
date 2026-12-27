@@ -36,6 +36,6 @@ uv build
 ## Snapshot
 
 216/216 matrix completed (162 LEAK / 54 SAFE); 2/2 boundary-loss mechanisms reproduced
-(1.889161 activation change, 118 forbidden edges each); oracle 120 valid + 96 violating,
+(2.523309 activation change, 118 forbidden edges each); oracle 120 valid + 96 violating,
 0 false safe / 0 false alarms; 96/96 repairs verified with 0 permitted-edge losses;
 30/30 unsupported configs UNKNOWN; kill criteria clear. See `reports/findings.md`.

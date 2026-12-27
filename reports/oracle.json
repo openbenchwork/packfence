@@ -2679,7 +2679,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 36,
       "detector_forbidden_edges": 36,
-      "forbidden_influence": 0.451546,
+      "forbidden_influence": 0.513741,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -2700,7 +2700,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 64,
       "detector_forbidden_edges": 64,
-      "forbidden_influence": 0.465674,
+      "forbidden_influence": 0.596378,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -2721,7 +2721,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 1,
       "detector_forbidden_edges": 1,
-      "forbidden_influence": 0.897084,
+      "forbidden_influence": 0.639713,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -2742,7 +2742,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 1,
       "detector_forbidden_edges": 1,
-      "forbidden_influence": 0.71805,
+      "forbidden_influence": 0.408396,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -2763,7 +2763,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 576,
       "detector_forbidden_edges": 576,
-      "forbidden_influence": 0.935539,
+      "forbidden_influence": 0.290114,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -2784,7 +2784,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 1024,
       "detector_forbidden_edges": 1024,
-      "forbidden_influence": 0.287268,
+      "forbidden_influence": 0.373813,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -2805,7 +2805,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 6,
       "detector_forbidden_edges": 6,
-      "forbidden_influence": 0.603965,
+      "forbidden_influence": 0.657884,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -2826,7 +2826,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 6,
       "detector_forbidden_edges": 6,
-      "forbidden_influence": 0.801641,
+      "forbidden_influence": 0.945366,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -2847,7 +2847,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 32,
       "detector_forbidden_edges": 32,
-      "forbidden_influence": 0.509172,
+      "forbidden_influence": 0.568362,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -2868,7 +2868,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 55,
       "detector_forbidden_edges": 55,
-      "forbidden_influence": 0.413852,
+      "forbidden_influence": 0.717802,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -2889,7 +2889,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 28,
       "detector_forbidden_edges": 28,
-      "forbidden_influence": 0.391872,
+      "forbidden_influence": 0.584498,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -2910,7 +2910,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 28,
       "detector_forbidden_edges": 28,
-      "forbidden_influence": 0.654882,
+      "forbidden_influence": 0.428849,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -2931,7 +2931,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 512,
       "detector_forbidden_edges": 512,
-      "forbidden_influence": 0.353341,
+      "forbidden_influence": 0.591277,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -2952,7 +2952,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 903,
       "detector_forbidden_edges": 903,
-      "forbidden_influence": 0.466906,
+      "forbidden_influence": 0.416349,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -2973,7 +2973,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 120,
       "detector_forbidden_edges": 120,
-      "forbidden_influence": 0.391476,
+      "forbidden_influence": 0.346069,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -2994,7 +2994,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 120,
       "detector_forbidden_edges": 120,
-      "forbidden_influence": 0.416424,
+      "forbidden_influence": 0.440043,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -3016,7 +3016,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 48,
       "detector_forbidden_edges": 48,
-      "forbidden_influence": 0.707447,
+      "forbidden_influence": 0.571207,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -3038,7 +3038,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 85,
       "detector_forbidden_edges": 85,
-      "forbidden_influence": 0.600778,
+      "forbidden_influence": 0.559898,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -3060,7 +3060,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 2,
       "detector_forbidden_edges": 2,
-      "forbidden_influence": 0.804597,
+      "forbidden_influence": 0.52033,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -3082,7 +3082,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 2,
       "detector_forbidden_edges": 2,
-      "forbidden_influence": 0.901211,
+      "forbidden_influence": 0.962353,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -3104,7 +3104,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 768,
       "detector_forbidden_edges": 768,
-      "forbidden_influence": 0.447271,
+      "forbidden_influence": 0.368958,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -3126,7 +3126,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 1365,
       "detector_forbidden_edges": 1365,
-      "forbidden_influence": 0.443311,
+      "forbidden_influence": 0.407446,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -3148,7 +3148,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 12,
       "detector_forbidden_edges": 12,
-      "forbidden_influence": 0.817538,
+      "forbidden_influence": 0.687357,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -3170,7 +3170,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 12,
       "detector_forbidden_edges": 12,
-      "forbidden_influence": 0.59906,
+      "forbidden_influence": 0.656248,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -3192,7 +3192,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 45,
       "detector_forbidden_edges": 45,
-      "forbidden_influence": 0.562686,
+      "forbidden_influence": 0.523048,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -3214,7 +3214,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 80,
       "detector_forbidden_edges": 80,
-      "forbidden_influence": 0.664868,
+      "forbidden_influence": 0.863624,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -3236,7 +3236,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 54,
       "detector_forbidden_edges": 54,
-      "forbidden_influence": 0.640176,
+      "forbidden_influence": 0.668485,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -3258,7 +3258,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 56,
       "detector_forbidden_edges": 56,
-      "forbidden_influence": 0.577284,
+      "forbidden_influence": 0.46408,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -3280,7 +3280,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 720,
       "detector_forbidden_edges": 720,
-      "forbidden_influence": 0.766484,
+      "forbidden_influence": 0.591253,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -3302,7 +3302,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 1280,
       "detector_forbidden_edges": 1280,
-      "forbidden_influence": 0.453651,
+      "forbidden_influence": 0.262974,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -3324,7 +3324,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 240,
       "detector_forbidden_edges": 240,
-      "forbidden_influence": 0.327093,
+      "forbidden_influence": 0.750871,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -3346,7 +3346,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 240,
       "detector_forbidden_edges": 240,
-      "forbidden_influence": 0.419707,
+      "forbidden_influence": 0.522121,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -3369,7 +3369,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 51,
       "detector_forbidden_edges": 51,
-      "forbidden_influence": 0.697459,
+      "forbidden_influence": 0.776562,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -3392,7 +3392,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 90,
       "detector_forbidden_edges": 90,
-      "forbidden_influence": 0.469947,
+      "forbidden_influence": 0.485682,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -3415,7 +3415,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 3,
       "detector_forbidden_edges": 3,
-      "forbidden_influence": 0.943098,
+      "forbidden_influence": 0.873084,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -3438,7 +3438,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 3,
       "detector_forbidden_edges": 3,
-      "forbidden_influence": 0.930911,
+      "forbidden_influence": 0.87748,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -3461,7 +3461,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 831,
       "detector_forbidden_edges": 831,
-      "forbidden_influence": 0.37499,
+      "forbidden_influence": 0.535703,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -3484,7 +3484,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 1482,
       "detector_forbidden_edges": 1482,
-      "forbidden_influence": 0.468684,
+      "forbidden_influence": 0.519634,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -3507,7 +3507,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 18,
       "detector_forbidden_edges": 18,
-      "forbidden_influence": 0.794271,
+      "forbidden_influence": 0.778616,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -3530,7 +3530,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 18,
       "detector_forbidden_edges": 18,
-      "forbidden_influence": 0.904007,
+      "forbidden_influence": 0.938826,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -3553,7 +3553,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 51,
       "detector_forbidden_edges": 51,
-      "forbidden_influence": 0.744832,
+      "forbidden_influence": 0.376497,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -3576,7 +3576,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 87,
       "detector_forbidden_edges": 87,
-      "forbidden_influence": 0.631656,
+      "forbidden_influence": 0.554194,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -3599,7 +3599,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 68,
       "detector_forbidden_edges": 68,
-      "forbidden_influence": 0.680278,
+      "forbidden_influence": 0.517776,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -3622,7 +3622,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 75,
       "detector_forbidden_edges": 75,
-      "forbidden_influence": 0.700372,
+      "forbidden_influence": 0.652095,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -3645,7 +3645,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 805,
       "detector_forbidden_edges": 805,
-      "forbidden_influence": 0.468869,
+      "forbidden_influence": 0.359519,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -3668,7 +3668,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 1413,
       "detector_forbidden_edges": 1413,
-      "forbidden_influence": 0.477373,
+      "forbidden_influence": 0.41695,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -3691,7 +3691,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 358,
       "detector_forbidden_edges": 358,
-      "forbidden_influence": 0.711559,
+      "forbidden_influence": 0.505056,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -3714,7 +3714,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 360,
       "detector_forbidden_edges": 360,
-      "forbidden_influence": 0.679637,
+      "forbidden_influence": 0.53021,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -3735,7 +3735,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 14400,
       "detector_forbidden_edges": 14400,
-      "forbidden_influence": 0.240499,
+      "forbidden_influence": 0.354271,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -3756,7 +3756,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 36,
       "detector_forbidden_edges": 36,
-      "forbidden_influence": 0.451546,
+      "forbidden_influence": 0.513741,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -3777,7 +3777,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 1,
       "detector_forbidden_edges": 1,
-      "forbidden_influence": 0.547381,
+      "forbidden_influence": 0.574279,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -3798,7 +3798,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 1,
       "detector_forbidden_edges": 1,
-      "forbidden_influence": 0.73247,
+      "forbidden_influence": 0.550226,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -3819,7 +3819,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 1600,
       "detector_forbidden_edges": 1600,
-      "forbidden_influence": 0.31528,
+      "forbidden_influence": 0.316062,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -3840,7 +3840,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 3600,
       "detector_forbidden_edges": 3600,
-      "forbidden_influence": 0.327713,
+      "forbidden_influence": 0.617826,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -3861,7 +3861,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 6,
       "detector_forbidden_edges": 6,
-      "forbidden_influence": 0.706419,
+      "forbidden_influence": 0.580036,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -3882,7 +3882,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 6,
       "detector_forbidden_edges": 6,
-      "forbidden_influence": 0.664688,
+      "forbidden_influence": 0.712831,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -3903,7 +3903,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 12800,
       "detector_forbidden_edges": 12800,
-      "forbidden_influence": 0.217957,
+      "forbidden_influence": 0.297944,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -3924,7 +3924,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 32,
       "detector_forbidden_edges": 32,
-      "forbidden_influence": 0.509172,
+      "forbidden_influence": 0.568362,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -3945,7 +3945,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 28,
       "detector_forbidden_edges": 28,
-      "forbidden_influence": 0.487881,
+      "forbidden_influence": 0.483148,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -3966,7 +3966,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 28,
       "detector_forbidden_edges": 28,
-      "forbidden_influence": 0.683354,
+      "forbidden_influence": 0.628354,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -3987,7 +3987,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 1431,
       "detector_forbidden_edges": 1431,
-      "forbidden_influence": 0.24746,
+      "forbidden_influence": 0.355153,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -4008,7 +4008,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 3200,
       "detector_forbidden_edges": 3200,
-      "forbidden_influence": 0.289056,
+      "forbidden_influence": 0.346445,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -4029,7 +4029,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 120,
       "detector_forbidden_edges": 120,
-      "forbidden_influence": 0.447945,
+      "forbidden_influence": 0.565118,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -4050,7 +4050,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 120,
       "detector_forbidden_edges": 120,
-      "forbidden_influence": 0.392525,
+      "forbidden_influence": 0.406309,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -4072,7 +4072,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 19200,
       "detector_forbidden_edges": 19200,
-      "forbidden_influence": 0.514921,
+      "forbidden_influence": 0.324756,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -4094,7 +4094,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 48,
       "detector_forbidden_edges": 48,
-      "forbidden_influence": 0.707447,
+      "forbidden_influence": 0.571207,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -4116,7 +4116,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 2,
       "detector_forbidden_edges": 2,
-      "forbidden_influence": 0.743943,
+      "forbidden_influence": 0.595738,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -4138,7 +4138,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 2,
       "detector_forbidden_edges": 2,
-      "forbidden_influence": 0.883013,
+      "forbidden_influence": 0.737208,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -4160,7 +4160,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 2133,
       "detector_forbidden_edges": 2133,
-      "forbidden_influence": 0.406832,
+      "forbidden_influence": 0.275685,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -4182,7 +4182,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 4800,
       "detector_forbidden_edges": 4800,
-      "forbidden_influence": 0.598752,
+      "forbidden_influence": 0.705844,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -4204,7 +4204,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 12,
       "detector_forbidden_edges": 12,
-      "forbidden_influence": 0.884848,
+      "forbidden_influence": 0.656724,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -4226,7 +4226,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 12,
       "detector_forbidden_edges": 12,
-      "forbidden_influence": 0.672481,
+      "forbidden_influence": 0.59748,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -4248,7 +4248,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 18000,
       "detector_forbidden_edges": 18000,
-      "forbidden_influence": 0.465332,
+      "forbidden_influence": 0.347567,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -4270,7 +4270,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 45,
       "detector_forbidden_edges": 45,
-      "forbidden_influence": 0.562686,
+      "forbidden_influence": 0.523048,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -4292,7 +4292,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 50,
       "detector_forbidden_edges": 50,
-      "forbidden_influence": 0.630159,
+      "forbidden_influence": 0.779981,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -4314,7 +4314,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 56,
       "detector_forbidden_edges": 56,
-      "forbidden_influence": 0.556426,
+      "forbidden_influence": 0.806911,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -4336,7 +4336,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 2000,
       "detector_forbidden_edges": 2000,
-      "forbidden_influence": 0.449814,
+      "forbidden_influence": 0.521641,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -4358,7 +4358,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 4500,
       "detector_forbidden_edges": 4500,
-      "forbidden_influence": 0.343668,
+      "forbidden_influence": 0.408978,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -4380,7 +4380,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 240,
       "detector_forbidden_edges": 240,
-      "forbidden_influence": 0.369822,
+      "forbidden_influence": 0.508655,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -4402,7 +4402,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 240,
       "detector_forbidden_edges": 240,
-      "forbidden_influence": 0.421121,
+      "forbidden_influence": 0.709641,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -4425,7 +4425,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 20736,
       "detector_forbidden_edges": 20736,
-      "forbidden_influence": 0.366571,
+      "forbidden_influence": 0.620595,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -4448,7 +4448,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 51,
       "detector_forbidden_edges": 51,
-      "forbidden_influence": 0.697459,
+      "forbidden_influence": 0.776562,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -4471,7 +4471,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 3,
       "detector_forbidden_edges": 3,
-      "forbidden_influence": 0.902193,
+      "forbidden_influence": 0.868687,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -4494,7 +4494,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 3,
       "detector_forbidden_edges": 3,
-      "forbidden_influence": 0.973678,
+      "forbidden_influence": 0.847265,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -4517,7 +4517,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 2304,
       "detector_forbidden_edges": 2304,
-      "forbidden_influence": 0.502075,
+      "forbidden_influence": 0.548577,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -4540,7 +4540,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 5184,
       "detector_forbidden_edges": 5184,
-      "forbidden_influence": 0.354729,
+      "forbidden_influence": 0.368498,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -4563,7 +4563,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 18,
       "detector_forbidden_edges": 18,
-      "forbidden_influence": 0.540477,
+      "forbidden_influence": 0.463306,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -4586,7 +4586,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 18,
       "detector_forbidden_edges": 18,
-      "forbidden_influence": 0.636287,
+      "forbidden_influence": 0.833953,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -4609,7 +4609,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 19959,
       "detector_forbidden_edges": 19959,
-      "forbidden_influence": 0.245424,
+      "forbidden_influence": 0.468878,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -4632,7 +4632,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 51,
       "detector_forbidden_edges": 51,
-      "forbidden_influence": 0.744832,
+      "forbidden_influence": 0.376497,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -4655,7 +4655,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 63,
       "detector_forbidden_edges": 63,
-      "forbidden_influence": 0.570142,
+      "forbidden_influence": 0.696066,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -4678,7 +4678,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 82,
       "detector_forbidden_edges": 82,
-      "forbidden_influence": 0.447437,
+      "forbidden_influence": 0.703777,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -4701,7 +4701,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 2225,
       "detector_forbidden_edges": 2225,
-      "forbidden_influence": 0.320704,
+      "forbidden_influence": 0.537038,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -4724,7 +4724,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 4981,
       "detector_forbidden_edges": 4981,
-      "forbidden_influence": 0.361079,
+      "forbidden_influence": 0.783495,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -4747,7 +4747,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 360,
       "detector_forbidden_edges": 360,
-      "forbidden_influence": 0.522048,
+      "forbidden_influence": 0.629065,
       "mask_mismatch_edges": 0,
       "match": true
     },
@@ -4770,7 +4770,7 @@
       "detector_verdict": "LEAK",
       "oracle_forbidden_edges": 360,
       "detector_forbidden_edges": 360,
-      "forbidden_influence": 0.504441,
+      "forbidden_influence": 0.535422,
       "mask_mismatch_edges": 0,
       "match": true
     }
