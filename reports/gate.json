@@ -1,0 +1,162 @@
+{
+  "project": "packfence",
+  "gate_version": "pre-registered batch-10 PackFence gate",
+  "gate_source": "proposals/batch-10-selected.md (copied to GATE.md before implementation)",
+  "environment": {
+    "python": "3.12",
+    "platform": "linux-x86_64",
+    "torch": "2.7.1+cpu",
+    "transformers": "4.57.1",
+    "numpy": "2.2.6",
+    "device": "cpu",
+    "cuda_available": false,
+    "synthetic_activations_only": true,
+    "model_weights_loaded": false
+  },
+  "criteria": [
+    {
+      "id": "S1",
+      "description": "Run 216 combinations of packing boundaries, sequence lengths, masks, position IDs and causal/window configs through pinned Transformers and PyTorch",
+      "threshold": {
+        "completed": 216,
+        "errors": 0
+      },
+      "observed": {
+        "completed": 216,
+        "errors": 0,
+        "combinations": 216
+      },
+      "passed": true
+    },
+    {
+      "id": "S2",
+      "description": "Reproduce both boundary-loss mechanisms on Transformers 4.57.1 + PyTorch 2.7.1 CPU (added all-ones attention mask; omitted position resets), each with cross-example activation change >= 1e-4",
+      "threshold": {
+        "reproduced": 2,
+        "min_cross_example_activation_change": 0.0001,
+        "transformers": "4.57.1",
+        "torch": "2.7.1+cpu"
+      },
+      "observed": {
+        "reproduced": 2,
+        "cross_example_activation_changes": {
+          "added_all_ones_attention_mask": 1.889161,
+          "omitted_position_resets": 1.889161
+        },
+        "mechanism_ids": [
+          "added_all_ones_attention_mask",
+          "omitted_position_resets"
+        ],
+        "torch": "2.7.1+cpu",
+        "transformers": "4.57.1",
+        "cuda_available": false,
+        "reference_control_isolated": true
+      },
+      "passed": true
+    },
+    {
+      "id": "S3",
+      "description": "Match independent segment-based mathematical oracle on 120 valid + 96 violating layouts: false_safe == 0 and false_alarms <= 1",
+      "threshold": {
+        "valid": 120,
+        "violating": 96,
+        "false_safe": 0,
+        "false_alarms_max": 1
+      },
+      "observed": {
+        "valid": 120,
+        "violating": 96,
+        "false_safe": 0,
+        "false_alarms": 0,
+        "mask_mismatch_layouts": 0,
+        "detector_errors": 0
+      },
+      "passed": true
+    },
+    {
+      "id": "S4",
+      "description": "At least 90 of 96 violating layouts admit a repair reducing forbidden influence below 1e-6 while preserving permitted within-segment attention; permitted_edge_losses == 0",
+      "threshold": {
+        "violating_layouts": 96,
+        "verified_min": 90,
+        "permitted_edge_losses": 0
+      },
+      "observed": {
+        "violating_layouts": 96,
+        "verified": 96,
+        "permitted_edge_losses": 0,
+        "forbidden_influence_max": 0.0,
+        "required_attention_preserved": 96
+      },
+      "passed": true
+    },
+    {
+      "id": "S5",
+      "description": "Return UNKNOWN for all 30 unsupported configurations (GPU-only kernels / unprobed hybrid paths): unknown == 30 and incorrectly_certified == 0",
+      "threshold": {
+        "configs": 30,
+        "unknown": 30,
+        "incorrectly_certified": 0
+      },
+      "observed": {
+        "configs": 30,
+        "unknown": 30,
+        "incorrectly_certified": 0
+      },
+      "passed": true
+    }
+  ],
+  "kill_criteria": [
+    {
+      "id": "K1",
+      "description": "Any false-safe result (a violating layout classified safe)",
+      "observed": {
+        "false_safe": 0,
+        "oracle_detector_errors": 0
+      },
+      "triggered": false
+    },
+    {
+      "id": "K2",
+      "description": "Any repair isolates by disabling required within-example attention",
+      "observed": {
+        "permitted_edge_losses": 0,
+        "layouts_with_permitted_loss": 0
+      },
+      "triggered": false
+    },
+    {
+      "id": "K3",
+      "description": "Either boundary-loss reproduction fails (reproduced < 2 or activation change < 1e-4)",
+      "observed": {
+        "reproduced": 2,
+        "cross_example_activation_changes": [
+          1.889161,
+          1.889161
+        ],
+        "threshold": 0.0001
+      },
+      "triggered": false
+    },
+    {
+      "id": "K4",
+      "description": "Any unsupported backend reported verified",
+      "observed": {
+        "incorrectly_certified": 0,
+        "unknown": 30,
+        "configs": 30
+      },
+      "triggered": false
+    }
+  ],
+  "all_success_passed": true,
+  "kill_triggered": false,
+  "gate_passed": true,
+  "evidence_sha256": {
+    "matrix.json": "de0c970460c07ea4a1adb4b09d60d954c50903f2beb2feef521d363fdbe04469",
+    "mechanisms.json": "80ec958cc2bf585206af080402bdc55d7caa4d8897c6a7cefc3fb23a4db5b262",
+    "oracle.json": "2ef75e169bc3f6b0fa3e539c45edd84e778dc7cd57dcd088680cf42ba518afd6",
+    "repair.json": "6021fd1d99c5900fba001c6f2d93f6b25938bc7da691ef1e2a5756fd8b2fcfb5",
+    "unsupported.json": "208a6f0df9cdb82590428c354fc59ee0c5db55fba76d5d1c4f044ca850291583"
+  }
+}

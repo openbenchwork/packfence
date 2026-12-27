@@ -1,0 +1,106 @@
+{
+  "criterion": "S2",
+  "environment": {
+    "python": "3.12",
+    "platform": "linux-x86_64",
+    "torch": "2.7.1+cpu",
+    "transformers": "4.57.1",
+    "numpy": "2.2.6",
+    "device": "cpu",
+    "cuda_available": false,
+    "synthetic_activations_only": true,
+    "model_weights_loaded": false
+  },
+  "pinned_versions_expected": {
+    "torch": "2.7.1+cpu",
+    "transformers": "4.57.1",
+    "device": "cpu"
+  },
+  "segments": [
+    6,
+    8,
+    5
+  ],
+  "reference": {
+    "spec": {
+      "segments": [
+        6,
+        8,
+        5
+      ],
+      "attention_type": "causal",
+      "sliding_window": null,
+      "attn_implementation": "sdpa",
+      "position_mode": "reset",
+      "attention_mask_mode": "none",
+      "hybrid_attention": null,
+      "device": "cpu"
+    },
+    "verdict": "SAFE",
+    "forbidden_edge_count": 0,
+    "cross_example_activation_change": 0.0,
+    "transformers_mask_kind": "transformers_bool_4d",
+    "numerical_verified": true,
+    "control_isolated": true
+  },
+  "activation_threshold": 0.0001,
+  "mechanisms": [
+    {
+      "id": "added_all_ones_attention_mask",
+      "description": "Add an all-ones 2D attention_mask while keeping resetting position ids. Transformers 4.57.1 skips packed-boundary inference whenever a 2D attention mask is present, so the causal mask spans packed examples.",
+      "spec": {
+        "segments": [
+          6,
+          8,
+          5
+        ],
+        "attention_type": "causal",
+        "sliding_window": null,
+        "attn_implementation": "sdpa",
+        "position_mode": "reset",
+        "attention_mask_mode": "all_ones",
+        "hybrid_attention": null,
+        "device": "cpu"
+      },
+      "verdict": "LEAK",
+      "transformers_mask_kind": "transformers_returned_none_is_causal",
+      "forbidden_edge_count": 118,
+      "forbidden_influence": 0.457027,
+      "mechanism_perturbation_change": 0.457027,
+      "cross_example_activation_change": 1.889161,
+      "activation_threshold": 0.0001,
+      "numerical_max_abs_error": 0.0,
+      "numerical_verified": true,
+      "reproduced": true
+    },
+    {
+      "id": "omitted_position_resets",
+      "description": "Omit per-example position resets (monotonic position_ids 0..L-1) with attention_mask=None. find_packed_sequence_indices sees diff==1 everywhere, so all packed tokens belong to one inferred sequence and the causal mask spans packed examples.",
+      "spec": {
+        "segments": [
+          6,
+          8,
+          5
+        ],
+        "attention_type": "causal",
+        "sliding_window": null,
+        "attn_implementation": "sdpa",
+        "position_mode": "monotonic",
+        "attention_mask_mode": "none",
+        "hybrid_attention": null,
+        "device": "cpu"
+      },
+      "verdict": "LEAK",
+      "transformers_mask_kind": "transformers_bool_4d",
+      "forbidden_edge_count": 118,
+      "forbidden_influence": 0.457027,
+      "mechanism_perturbation_change": 0.457027,
+      "cross_example_activation_change": 1.889161,
+      "activation_threshold": 0.0001,
+      "numerical_max_abs_error": 0.0,
+      "numerical_verified": true,
+      "reproduced": true
+    }
+  ],
+  "reproduced": 2
+}

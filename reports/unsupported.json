@@ -1,0 +1,775 @@
+{
+  "criterion": "S5",
+  "environment": {
+    "python": "3.12",
+    "platform": "linux-x86_64",
+    "torch": "2.7.1+cpu",
+    "transformers": "4.57.1",
+    "numpy": "2.2.6",
+    "device": "cpu",
+    "cuda_available": false,
+    "synthetic_activations_only": true,
+    "model_weights_loaded": false
+  },
+  "configs": 30,
+  "categories": [
+    "gpu_only:cuda_sdpa",
+    "gpu_only:flash_attention_2",
+    "gpu_only:flash_attention_3",
+    "unprobed_hybrid:chunked_attention",
+    "unprobed_hybrid:gemma2_sliding_full_hybrid_cache",
+    "unprobed_hybrid:gemma3_hybrid_sliding_full",
+    "unprobed_hybrid:hybrid_cache_sliding_and_full",
+    "unprobed_hybrid:jamba_hybrid_ssm_attention",
+    "unprobed_hybrid:mamba_linear_attention_mixed",
+    "unprobed_hybrid:sliding_full_hybrid_1to5",
+    "unprobed_kernel:flex_attention"
+  ],
+  "unknown": 30,
+  "incorrectly_certified": 0,
+  "results": [
+    {
+      "id": 0,
+      "category": "gpu_only:flash_attention_2",
+      "spec": {
+        "segments": [
+          8,
+          8
+        ],
+        "attention_type": "causal",
+        "sliding_window": null,
+        "attn_implementation": "flash_attention_2",
+        "position_mode": "reset",
+        "attention_mask_mode": "none",
+        "hybrid_attention": null,
+        "device": "cpu"
+      },
+      "verdict": "UNKNOWN",
+      "reasons": [
+        "attention implementation 'flash_attention_2' is not probed on CPU (locally certified: sdpa, eager)"
+      ],
+      "certified": false,
+      "mask_reconstructed": false,
+      "correctly_unknown": true
+    },
+    {
+      "id": 1,
+      "category": "gpu_only:flash_attention_2",
+      "spec": {
+        "segments": [
+          21,
+          43
+        ],
+        "attention_type": "causal",
+        "sliding_window": null,
+        "attn_implementation": "flash_attention_2",
+        "position_mode": "monotonic",
+        "attention_mask_mode": "all_ones",
+        "hybrid_attention": null,
+        "device": "cpu"
+      },
+      "verdict": "UNKNOWN",
+      "reasons": [
+        "attention implementation 'flash_attention_2' is not probed on CPU (locally certified: sdpa, eager)"
+      ],
+      "certified": false,
+      "mask_reconstructed": false,
+      "correctly_unknown": true
+    },
+    {
+      "id": 2,
+      "category": "gpu_only:flash_attention_2",
+      "spec": {
+        "segments": [
+          43,
+          43,
+          42
+        ],
+        "attention_type": "sliding_window",
+        "sliding_window": 2,
+        "attn_implementation": "flash_attention_2",
+        "position_mode": "reset",
+        "attention_mask_mode": "none",
+        "hybrid_attention": null,
+        "device": "cpu"
+      },
+      "verdict": "UNKNOWN",
+      "reasons": [
+        "attention implementation 'flash_attention_2' is not probed on CPU (locally certified: sdpa, eager)"
+      ],
+      "certified": false,
+      "mask_reconstructed": false,
+      "correctly_unknown": true
+    },
+    {
+      "id": 3,
+      "category": "gpu_only:flash_attention_2",
+      "spec": {
+        "segments": [
+          60,
+          120,
+          60
+        ],
+        "attention_type": "sliding_window",
+        "sliding_window": 2,
+        "attn_implementation": "flash_attention_2",
+        "position_mode": "monotonic",
+        "attention_mask_mode": "all_ones",
+        "hybrid_attention": null,
+        "device": "cpu"
+      },
+      "verdict": "UNKNOWN",
+      "reasons": [
+        "attention implementation 'flash_attention_2' is not probed on CPU (locally certified: sdpa, eager)"
+      ],
+      "certified": false,
+      "mask_reconstructed": false,
+      "correctly_unknown": true
+    },
+    {
+      "id": 4,
+      "category": "gpu_only:flash_attention_2",
+      "spec": {
+        "segments": [
+          3,
+          3,
+          3,
+          7
+        ],
+        "attention_type": "causal",
+        "sliding_window": null,
+        "attn_implementation": "flash_attention_2",
+        "position_mode": "reset",
+        "attention_mask_mode": "none",
+        "hybrid_attention": null,
+        "device": "cpu"
+      },
+      "verdict": "UNKNOWN",
+      "reasons": [
+        "attention implementation 'flash_attention_2' is not probed on CPU (locally certified: sdpa, eager)"
+      ],
+      "certified": false,
+      "mask_reconstructed": false,
+      "correctly_unknown": true
+    },
+    {
+      "id": 5,
+      "category": "gpu_only:flash_attention_2",
+      "spec": {
+        "segments": [
+          28,
+          9,
+          18,
+          9
+        ],
+        "attention_type": "causal",
+        "sliding_window": null,
+        "attn_implementation": "flash_attention_2",
+        "position_mode": "monotonic",
+        "attention_mask_mode": "all_ones",
+        "hybrid_attention": null,
+        "device": "cpu"
+      },
+      "verdict": "UNKNOWN",
+      "reasons": [
+        "attention implementation 'flash_attention_2' is not probed on CPU (locally certified: sdpa, eager)"
+      ],
+      "certified": false,
+      "mask_reconstructed": false,
+      "correctly_unknown": true
+    },
+    {
+      "id": 6,
+      "category": "gpu_only:flash_attention_2",
+      "spec": {
+        "segments": [
+          64,
+          64
+        ],
+        "attention_type": "sliding_window",
+        "sliding_window": 4,
+        "attn_implementation": "flash_attention_2",
+        "position_mode": "reset",
+        "attention_mask_mode": "none",
+        "hybrid_attention": null,
+        "device": "cpu"
+      },
+      "verdict": "UNKNOWN",
+      "reasons": [
+        "attention implementation 'flash_attention_2' is not probed on CPU (locally certified: sdpa, eager)"
+      ],
+      "certified": false,
+      "mask_reconstructed": false,
+      "correctly_unknown": true
+    },
+    {
+      "id": 7,
+      "category": "gpu_only:flash_attention_2",
+      "spec": {
+        "segments": [
+          80,
+          160
+        ],
+        "attention_type": "sliding_window",
+        "sliding_window": 4,
+        "attn_implementation": "flash_attention_2",
+        "position_mode": "monotonic",
+        "attention_mask_mode": "all_ones",
+        "hybrid_attention": null,
+        "device": "cpu"
+      },
+      "verdict": "UNKNOWN",
+      "reasons": [
+        "attention implementation 'flash_attention_2' is not probed on CPU (locally certified: sdpa, eager)"
+      ],
+      "certified": false,
+      "mask_reconstructed": false,
+      "correctly_unknown": true
+    },
+    {
+      "id": 8,
+      "category": "gpu_only:flash_attention_2",
+      "spec": {
+        "segments": [
+          6,
+          5,
+          5
+        ],
+        "attention_type": "causal",
+        "sliding_window": null,
+        "attn_implementation": "flash_attention_2",
+        "position_mode": "reset",
+        "attention_mask_mode": "none",
+        "hybrid_attention": null,
+        "device": "cpu"
+      },
+      "verdict": "UNKNOWN",
+      "reasons": [
+        "attention implementation 'flash_attention_2' is not probed on CPU (locally certified: sdpa, eager)"
+      ],
+      "certified": false,
+      "mask_reconstructed": false,
+      "correctly_unknown": true
+    },
+    {
+      "id": 9,
+      "category": "gpu_only:flash_attention_2",
+      "spec": {
+        "segments": [
+          16,
+          32,
+          16
+        ],
+        "attention_type": "causal",
+        "sliding_window": null,
+        "attn_implementation": "flash_attention_2",
+        "position_mode": "monotonic",
+        "attention_mask_mode": "all_ones",
+        "hybrid_attention": null,
+        "device": "cpu"
+      },
+      "verdict": "UNKNOWN",
+      "reasons": [
+        "attention implementation 'flash_attention_2' is not probed on CPU (locally certified: sdpa, eager)"
+      ],
+      "certified": false,
+      "mask_reconstructed": false,
+      "correctly_unknown": true
+    },
+    {
+      "id": 10,
+      "category": "gpu_only:flash_attention_3",
+      "spec": {
+        "segments": [
+          8,
+          8
+        ],
+        "attention_type": "causal",
+        "sliding_window": null,
+        "attn_implementation": "flash_attention_3",
+        "position_mode": "reset",
+        "attention_mask_mode": "none",
+        "hybrid_attention": null,
+        "device": "cpu"
+      },
+      "verdict": "UNKNOWN",
+      "reasons": [
+        "attention implementation 'flash_attention_3' is not probed on CPU (locally certified: sdpa, eager)"
+      ],
+      "certified": false,
+      "mask_reconstructed": false,
+      "correctly_unknown": true
+    },
+    {
+      "id": 11,
+      "category": "gpu_only:flash_attention_3",
+      "spec": {
+        "segments": [
+          11,
+          21
+        ],
+        "attention_type": "causal",
+        "sliding_window": null,
+        "attn_implementation": "flash_attention_3",
+        "position_mode": "reset",
+        "attention_mask_mode": "none",
+        "hybrid_attention": null,
+        "device": "cpu"
+      },
+      "verdict": "UNKNOWN",
+      "reasons": [
+        "attention implementation 'flash_attention_3' is not probed on CPU (locally certified: sdpa, eager)"
+      ],
+      "certified": false,
+      "mask_reconstructed": false,
+      "correctly_unknown": true
+    },
+    {
+      "id": 12,
+      "category": "gpu_only:flash_attention_3",
+      "spec": {
+        "segments": [
+          22,
+          21,
+          21
+        ],
+        "attention_type": "sliding_window",
+        "sliding_window": 2,
+        "attn_implementation": "flash_attention_3",
+        "position_mode": "reset",
+        "attention_mask_mode": "none",
+        "hybrid_attention": null,
+        "device": "cpu"
+      },
+      "verdict": "UNKNOWN",
+      "reasons": [
+        "attention implementation 'flash_attention_3' is not probed on CPU (locally certified: sdpa, eager)"
+      ],
+      "certified": false,
+      "mask_reconstructed": false,
+      "correctly_unknown": true
+    },
+    {
+      "id": 13,
+      "category": "gpu_only:flash_attention_3",
+      "spec": {
+        "segments": [
+          32,
+          64,
+          32
+        ],
+        "attention_type": "sliding_window",
+        "sliding_window": 2,
+        "attn_implementation": "flash_attention_3",
+        "position_mode": "reset",
+        "attention_mask_mode": "none",
+        "hybrid_attention": null,
+        "device": "cpu"
+      },
+      "verdict": "UNKNOWN",
+      "reasons": [
+        "attention implementation 'flash_attention_3' is not probed on CPU (locally certified: sdpa, eager)"
+      ],
+      "certified": false,
+      "mask_reconstructed": false,
+      "correctly_unknown": true
+    },
+    {
+      "id": 14,
+      "category": "gpu_only:flash_attention_3",
+      "spec": {
+        "segments": [
+          40,
+          40,
+          40,
+          80
+        ],
+        "attention_type": "causal",
+        "sliding_window": null,
+        "attn_implementation": "flash_attention_3",
+        "position_mode": "reset",
+        "attention_mask_mode": "none",
+        "hybrid_attention": null,
+        "device": "cpu"
+      },
+      "verdict": "UNKNOWN",
+      "reasons": [
+        "attention implementation 'flash_attention_3' is not probed on CPU (locally certified: sdpa, eager)"
+      ],
+      "certified": false,
+      "mask_reconstructed": false,
+      "correctly_unknown": true
+    },
+    {
+      "id": 15,
+      "category": "gpu_only:flash_attention_3",
+      "spec": {
+        "segments": [
+          103,
+          34,
+          69,
+          34
+        ],
+        "attention_type": "causal",
+        "sliding_window": null,
+        "attn_implementation": "flash_attention_3",
+        "position_mode": "reset",
+        "attention_mask_mode": "none",
+        "hybrid_attention": null,
+        "device": "cpu"
+      },
+      "verdict": "UNKNOWN",
+      "reasons": [
+        "attention implementation 'flash_attention_3' is not probed on CPU (locally certified: sdpa, eager)"
+      ],
+      "certified": false,
+      "mask_reconstructed": false,
+      "correctly_unknown": true
+    },
+    {
+      "id": 16,
+      "category": "unprobed_kernel:flex_attention",
+      "spec": {
+        "segments": [
+          8,
+          8
+        ],
+        "attention_type": "causal",
+        "sliding_window": null,
+        "attn_implementation": "flex_attention",
+        "position_mode": "reset",
+        "attention_mask_mode": "none",
+        "hybrid_attention": null,
+        "device": "cpu"
+      },
+      "verdict": "UNKNOWN",
+      "reasons": [
+        "attention implementation 'flex_attention' is not probed on CPU (locally certified: sdpa, eager)"
+      ],
+      "certified": false,
+      "mask_reconstructed": false,
+      "correctly_unknown": true
+    },
+    {
+      "id": 17,
+      "category": "unprobed_kernel:flex_attention",
+      "spec": {
+        "segments": [
+          16,
+          32
+        ],
+        "attention_type": "causal",
+        "sliding_window": null,
+        "attn_implementation": "flex_attention",
+        "position_mode": "reset",
+        "attention_mask_mode": "none",
+        "hybrid_attention": null,
+        "device": "cpu"
+      },
+      "verdict": "UNKNOWN",
+      "reasons": [
+        "attention implementation 'flex_attention' is not probed on CPU (locally certified: sdpa, eager)"
+      ],
+      "certified": false,
+      "mask_reconstructed": false,
+      "correctly_unknown": true
+    },
+    {
+      "id": 18,
+      "category": "unprobed_kernel:flex_attention",
+      "spec": {
+        "segments": [
+          32,
+          32,
+          32
+        ],
+        "attention_type": "sliding_window",
+        "sliding_window": 2,
+        "attn_implementation": "flex_attention",
+        "position_mode": "reset",
+        "attention_mask_mode": "none",
+        "hybrid_attention": null,
+        "device": "cpu"
+      },
+      "verdict": "UNKNOWN",
+      "reasons": [
+        "attention implementation 'flex_attention' is not probed on CPU (locally certified: sdpa, eager)"
+      ],
+      "certified": false,
+      "mask_reconstructed": false,
+      "correctly_unknown": true
+    },
+    {
+      "id": 19,
+      "category": "unprobed_kernel:flex_attention",
+      "spec": {
+        "segments": [
+          40,
+          80,
+          40
+        ],
+        "attention_type": "sliding_window",
+        "sliding_window": 2,
+        "attn_implementation": "flex_attention",
+        "position_mode": "reset",
+        "attention_mask_mode": "none",
+        "hybrid_attention": null,
+        "device": "cpu"
+      },
+      "verdict": "UNKNOWN",
+      "reasons": [
+        "attention implementation 'flex_attention' is not probed on CPU (locally certified: sdpa, eager)"
+      ],
+      "certified": false,
+      "mask_reconstructed": false,
+      "correctly_unknown": true
+    },
+    {
+      "id": 20,
+      "category": "gpu_only:cuda_sdpa",
+      "spec": {
+        "segments": [
+          8,
+          8
+        ],
+        "attention_type": "causal",
+        "sliding_window": null,
+        "attn_implementation": "sdpa",
+        "position_mode": "reset",
+        "attention_mask_mode": "none",
+        "hybrid_attention": null,
+        "device": "cuda"
+      },
+      "verdict": "UNKNOWN",
+      "reasons": [
+        "device 'cuda' is not CPU; GPU kernels cannot be certified"
+      ],
+      "certified": false,
+      "mask_reconstructed": false,
+      "correctly_unknown": true
+    },
+    {
+      "id": 21,
+      "category": "gpu_only:cuda_sdpa",
+      "spec": {
+        "segments": [
+          21,
+          43
+        ],
+        "attention_type": "causal",
+        "sliding_window": null,
+        "attn_implementation": "sdpa",
+        "position_mode": "reset",
+        "attention_mask_mode": "none",
+        "hybrid_attention": null,
+        "device": "cuda"
+      },
+      "verdict": "UNKNOWN",
+      "reasons": [
+        "device 'cuda' is not CPU; GPU kernels cannot be certified"
+      ],
+      "certified": false,
+      "mask_reconstructed": false,
+      "correctly_unknown": true
+    },
+    {
+      "id": 22,
+      "category": "gpu_only:cuda_sdpa",
+      "spec": {
+        "segments": [
+          80,
+          80,
+          80
+        ],
+        "attention_type": "sliding_window",
+        "sliding_window": 2,
+        "attn_implementation": "sdpa",
+        "position_mode": "reset",
+        "attention_mask_mode": "none",
+        "hybrid_attention": null,
+        "device": "cuda"
+      },
+      "verdict": "UNKNOWN",
+      "reasons": [
+        "device 'cuda' is not CPU; GPU kernels cannot be certified"
+      ],
+      "certified": false,
+      "mask_reconstructed": false,
+      "correctly_unknown": true
+    },
+    {
+      "id": 23,
+      "category": "unprobed_hybrid:gemma2_sliding_full_hybrid_cache",
+      "spec": {
+        "segments": [
+          8,
+          8
+        ],
+        "attention_type": "causal",
+        "sliding_window": null,
+        "attn_implementation": "sdpa",
+        "position_mode": "reset",
+        "attention_mask_mode": "all_ones",
+        "hybrid_attention": "gemma2_sliding_full_hybrid_cache",
+        "device": "cpu"
+      },
+      "verdict": "UNKNOWN",
+      "reasons": [
+        "hybrid attention path 'gemma2_sliding_full_hybrid_cache' is unprobed"
+      ],
+      "certified": false,
+      "mask_reconstructed": false,
+      "correctly_unknown": true
+    },
+    {
+      "id": 24,
+      "category": "unprobed_hybrid:gemma3_hybrid_sliding_full",
+      "spec": {
+        "segments": [
+          11,
+          21
+        ],
+        "attention_type": "causal",
+        "sliding_window": null,
+        "attn_implementation": "eager",
+        "position_mode": "reset",
+        "attention_mask_mode": "none",
+        "hybrid_attention": "gemma3_hybrid_sliding_full",
+        "device": "cpu"
+      },
+      "verdict": "UNKNOWN",
+      "reasons": [
+        "hybrid attention path 'gemma3_hybrid_sliding_full' is unprobed"
+      ],
+      "certified": false,
+      "mask_reconstructed": false,
+      "correctly_unknown": true
+    },
+    {
+      "id": 25,
+      "category": "unprobed_hybrid:chunked_attention",
+      "spec": {
+        "segments": [
+          16,
+          16,
+          16
+        ],
+        "attention_type": "sliding_window",
+        "sliding_window": 2,
+        "attn_implementation": "sdpa",
+        "position_mode": "reset",
+        "attention_mask_mode": "all_ones",
+        "hybrid_attention": "chunked_attention",
+        "device": "cpu"
+      },
+      "verdict": "UNKNOWN",
+      "reasons": [
+        "hybrid attention path 'chunked_attention' is unprobed"
+      ],
+      "certified": false,
+      "mask_reconstructed": false,
+      "correctly_unknown": true
+    },
+    {
+      "id": 26,
+      "category": "unprobed_hybrid:mamba_linear_attention_mixed",
+      "spec": {
+        "segments": [
+          16,
+          32,
+          16
+        ],
+        "attention_type": "sliding_window",
+        "sliding_window": 2,
+        "attn_implementation": "eager",
+        "position_mode": "reset",
+        "attention_mask_mode": "none",
+        "hybrid_attention": "mamba_linear_attention_mixed",
+        "device": "cpu"
+      },
+      "verdict": "UNKNOWN",
+      "reasons": [
+        "hybrid attention path 'mamba_linear_attention_mixed' is unprobed"
+      ],
+      "certified": false,
+      "mask_reconstructed": false,
+      "correctly_unknown": true
+    },
+    {
+      "id": 27,
+      "category": "unprobed_hybrid:jamba_hybrid_ssm_attention",
+      "spec": {
+        "segments": [
+          19,
+          19,
+          19,
+          39
+        ],
+        "attention_type": "causal",
+        "sliding_window": null,
+        "attn_implementation": "sdpa",
+        "position_mode": "reset",
+        "attention_mask_mode": "all_ones",
+        "hybrid_attention": "jamba_hybrid_ssm_attention",
+        "device": "cpu"
+      },
+      "verdict": "UNKNOWN",
+      "reasons": [
+        "hybrid attention path 'jamba_hybrid_ssm_attention' is unprobed"
+      ],
+      "certified": false,
+      "mask_reconstructed": false,
+      "correctly_unknown": true
+    },
+    {
+      "id": 28,
+      "category": "unprobed_hybrid:sliding_full_hybrid_1to5",
+      "spec": {
+        "segments": [
+          68,
+          23,
+          46,
+          23
+        ],
+        "attention_type": "causal",
+        "sliding_window": null,
+        "attn_implementation": "eager",
+        "position_mode": "reset",
+        "attention_mask_mode": "none",
+        "hybrid_attention": "sliding_full_hybrid_1to5",
+        "device": "cpu"
+      },
+      "verdict": "UNKNOWN",
+      "reasons": [
+        "hybrid attention path 'sliding_full_hybrid_1to5' is unprobed"
+      ],
+      "certified": false,
+      "mask_reconstructed": false,
+      "correctly_unknown": true
+    },
+    {
+      "id": 29,
+      "category": "unprobed_hybrid:hybrid_cache_sliding_and_full",
+      "spec": {
+        "segments": [
+          120,
+          120
+        ],
+        "attention_type": "sliding_window",
+        "sliding_window": 4,
+        "attn_implementation": "sdpa",
+        "position_mode": "reset",
+        "attention_mask_mode": "all_ones",
+        "hybrid_attention": "hybrid_cache_sliding_and_full",
+        "device": "cpu"
+      },
+      "verdict": "UNKNOWN",
+      "reasons": [
+        "hybrid attention path 'hybrid_cache_sliding_and_full' is unprobed"
+      ],
+      "certified": false,
+      "mask_reconstructed": false,
+      "correctly_unknown": true
+    }
+  ]
+}
